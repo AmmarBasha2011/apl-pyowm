@@ -1,0 +1,20 @@
+{
+  "name": "pyowm",
+  "package": "pyowm",
+  "version": "1.0.0",
+  "title": "مكتبة pyowm — مكتبة pyowm للغة APL للغة APL",
+  "description": "مكتبة pyowm للغة APL. كلمات عربية للغة APL تلف حزمة pyowm.",
+  "entry": "pyowm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyowm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyowm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyowm"
+}
